@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BiteRoute Food Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Top navigation bar (links change based on who is logged in) -->
+  <header class="top">
+    <a class="logo" href="#home"><span class="logo-mark">B</span>BiteRoute</a>
+    <nav id="nav" class="nav"></nav>
+  </header>
+
+  <!-- Every page is drawn inside this element by js/app.js -->
+  <main id="app"></main>
+
+  <footer class="foot">
+    <p>BiteRoute: online food ordering and delivery system (college project demo). Data is stored in your browser's localStorage.</p>
+    <button class="link" data-act="reset">Reset demo data</button>
+  </footer>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
